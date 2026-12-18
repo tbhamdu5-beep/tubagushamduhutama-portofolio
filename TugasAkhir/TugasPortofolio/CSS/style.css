@@ -1,0 +1,293 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f8faf9;
+  color: #222;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 10%;
+  background: white;
+}
+
+nav h2 {
+  color: #166534;
+}
+
+nav ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+nav a {
+  text-decoration: none;
+  color: #444;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #15803d;
+}
+
+/* HERO */
+.hero {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 10%;
+  gap: 40px;
+}
+
+.hero-text {
+  max-width: 550px;
+}
+
+.greeting {
+  color: #15803d;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  margin: 15px 0;
+}
+
+.hero-text h1 span {
+  color: #15803d;
+}
+
+.description {
+  color: #666;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  background: #166534;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.3s;
+  border: 2px solid #166534;
+}
+
+.btn:hover {
+  background: #14532d;
+  border-color: #14532d;
+}
+
+.btn-outline {
+  background: transparent;
+  color: #166534;
+}
+
+.btn-outline:hover {
+  background: #166534;
+  color: white;
+}
+
+/* HERO IMAGE */
+.hero-image img {
+  width: 280px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 50%;
+  background: #dcfce7;
+}
+
+/* SECTION */
+section {
+  padding: 70px 10%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-title h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.section-title p {
+  color: #777;
+}
+
+/* ABOUT */
+.about {
+  background: white;
+  text-align: center;
+}
+
+.about > p {
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.9;
+  color: #666;
+}
+
+/* SKILLS */
+.skills-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.skill {
+  background: white;
+  padding: 15px 25px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  color: #166534;
+  transition: 0.3s;
+}
+
+.skill:hover {
+  background: #166534;
+  color: white;
+}
+
+/* PROJECTS */
+.projects {
+  background: white;
+}
+
+.project-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.project-card {
+  background: #f8faf9;
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  border-color: #166534;
+}
+
+.project-card h3 {
+  margin-bottom: 12px;
+  color: #166534;
+}
+
+.project-card p {
+  color: #666;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+/* project card yang bisa diklik */
+.project-link {
+  display: block;
+  padding: 0;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.project-image {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+  border-bottom: 1px solid #eee;
+  background: #eef2f0;
+}
+
+.project-content {
+  padding: 20px 25px 24px;
+}
+
+.project-cta {
+  display: inline-block;
+  margin-top: 14px;
+  color: #166534;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* CONTACT */
+.contact {
+  text-align: center;
+}
+
+/* FOOTER */
+footer {
+  background: #166534;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  nav {
+    padding: 20px 5%;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav ul {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 50px 5%;
+  }
+
+  .hero-text h1 {
+    font-size: 36px;
+  }
+
+  .hero-image img {
+    width: 200px;
+    height: 200px;
+  }
+
+  .project-container {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 55px 5%;
+  }
+}
